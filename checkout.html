@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NextLearn - Checkout</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/index.css">
+    <link rel="stylesheet" href="./css/components.css">
+    <style>
+        .checkout-container { padding: 8rem 1.5rem 4rem; display: grid; grid-template-columns: 1.5fr 1fr; gap: 3rem; }
+        .form-section { background: var(--clr-bg-alt); padding: 2rem; border-radius: var(--radius-lg); border: 1px solid var(--clr-border); }
+        .summary-section { background: rgba(19, 27, 44, 0.5); padding: 2rem; border-radius: var(--radius-lg); border: 1px solid var(--clr-border); height: fit-content; }
+        .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1rem; }
+        .form-group { margin-bottom: 1rem; }
+        .form-label { display: block; font-size: 0.9rem; margin-bottom: 0.5rem; color: var(--clr-text-muted); }
+        .form-input { width: 100%; padding: 0.8rem; background: var(--clr-bg); border: 1px solid var(--clr-border); border-radius: var(--radius-sm); color: var(--clr-text); outline: none; }
+        .form-input:focus { border-color: var(--clr-primary); }
+        .summary-item { display: flex; justify-content: space-between; margin-bottom: 1rem; border-bottom: 1px solid var(--clr-border); padding-bottom: 1rem; }
+        .total-row { display: flex; justify-content: space-between; font-size: 1.5rem; font-weight: bold; margin-bottom: 2rem; }
+    </style>
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon"></div>
+                <span>NextLearn Secure Checkout</span>
+            </a>
+            <a href="courses.html" class="btn btn-ghost">Cancel & Return</a>
+        </div>
+    </nav>
+    <div class="container checkout-container">
+        <div class="form-section animate-in">
+            <h2 style="margin-bottom: 2rem;">Payment Details</h2>
+            <form action="dashboard.html" method="GET">
+                <div class="form-group">
+                    <label class="form-label">Name on Card</label>
+                    <input type="text" class="form-input" placeholder="John Doe" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Card Number</label>
+                    <input type="text" class="form-input" placeholder="0000 0000 0000 0000" required>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label class="form-label">Expiration Date</label>
+                        <input type="text" class="form-input" placeholder="MM/YY" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">CVC</label>
+                        <input type="text" class="form-input" placeholder="123" required>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-primary btn-large" style="width: 100%; margin-top:2rem;">Pay & Enroll Now</button>
+            </form>
+        </div>
+        <div class="summary-section animate-in" style="animation-delay: 0.2s;">
+            <h2 style="margin-bottom: 2rem;">Order Summary</h2>
+            <div class="summary-item">
+                <div>
+                    <h4 style="margin-bottom:0.3rem">The Complete Web Development Bootcamp 2026</h4>
+                    <span style="color:var(--clr-text-muted);font-size:0.85rem">By Dr. Angela Yu</span>
+                </div>
+                <div style="font-weight:bold;">$19.99</div>
+            </div>
+            <div class="summary-item" style="border:none">
+                <span class="form-label" style="margin:0">Taxes</span>
+                <span>$2.00</span>
+            </div>
+            <div class="total-row">
+                <span>Total</span>
+                <span class="text-gradient">$21.99</span>
+            </div>
+            <p style="font-size:0.85rem;color:var(--clr-text-muted);text-align:center;">By completing your purchase you agree to these Terms of Service.</p>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NextLearn - Course Details</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/index.css">
+    <link rel="stylesheet" href="./css/components.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon"></div>
+                <span>NextLearn</span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="courses.html" class="nav-link">Courses</a>
+                <a href="dashboard.html" class="nav-link">Dashboard</a>
+            </div>
+        </div>
+    </nav>
+    <div style="background:var(--clr-bg-alt); padding: 8rem 0 4rem; border-bottom: 1px solid var(--clr-border);">
+        <div class="container" style="display:grid;grid-template-columns:1.5fr 1fr; gap:4rem;">
+            <div>
+                <span class="course-badge" style="position:relative;top:0;right:0;margin-bottom:1rem;display:inline-block;">Bestseller</span>
+                <h1 style="font-size:3rem;margin-bottom:1rem;">The Complete Web Development Bootcamp 2026</h1>
+                <p style="color:var(--clr-text-muted);font-size:1.1rem;margin-bottom:2rem;">Become a Full-Stack Web Developer with just one course. HTML, CSS, Javascript, Node, React, PostgreSQL, Web3 and DApps.</p>
+                <div style="display:flex;gap:1.5rem;margin-bottom:2rem;">
+                    <div><strong style="color:#FBBF24">4.9 ★</strong> (24,500 ratings)</div>
+                    <div><strong>140,000</strong> students enrolled</div>
+                </div>
+                <div style="display:flex;align-items:center;gap:1rem;">
+                    <div class="author-avatar"></div>
+                    <div>Created by <strong>Dr. Angela Yu</strong></div>
+                </div>
+            </div>
+            <div style="position:relative;">
+                <div class="glass-panel interactive" style="position:absolute;top:-4rem;padding:1.5rem;border-radius:var(--radius-lg);width:100%;">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=80" style="width:100%;border-radius:var(--radius-sm);margin-bottom:1.5rem;">
+                    <h2 class="text-gradient" style="font-size:2.5rem;margin-bottom:1rem;">$19.99</h2>
+                    <a href="checkout.html" class="btn btn-primary btn-large" style="width:100%;margin-bottom:1rem;">Enroll In Course</a>
+                    <p style="color:var(--clr-text-muted);text-align:center;font-size:0.9rem;">30-Day Money-Back Guarantee</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container" style="padding: 4rem 1.5rem;">
+        <h2>What you'll learn</h2>
+        <ul style="color:var(--clr-text-muted);margin-top:1.5rem;line-height:2;padding-left:1.5rem;columns:2;gap:3rem;">
+            <li>Build 16 web development projects for your portfolio</li>
+            <li>Master frontend development with React</li>
+            <li>Learn backend development with Node and Python</li>
+            <li>Build fully-fledged websites and web apps for your startup or business</li>
+        </ul>
+    </div>
+</body>
+</html>

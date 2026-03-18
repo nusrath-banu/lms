@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NextLearn - Full Course Catalog</title>
+    <meta name="description" content="Browse hundreds of high-quality courses spanning across various domains from top industry experts.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/index.css">
+    <link rel="stylesheet" href="./css/components.css">
+    <style>
+        .page-header {
+            padding: 8rem 1.5rem 4rem;
+            text-align: center;
+            background: linear-gradient(to bottom, rgba(99, 102, 241, 0.1), transparent);
+            border-bottom: 1px solid var(--clr-border);
+        }
+        .page-title {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+        }
+        .filters-panel {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+        .filter-select {
+            background: var(--clr-bg-panel);
+            color: var(--clr-text);
+            border: 1px solid var(--clr-border);
+            padding: 0.8rem 1.5rem;
+            border-radius: var(--radius-sm);
+            font-family: inherit;
+            outline: none;
+            cursor: pointer;
+        }
+        .filter-select:hover {
+            border-color: var(--clr-primary-light);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon"></div>
+                <span>NextLearn</span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="courses.html" class="nav-link active">Courses</a>
+                <a href="index.html#paths" class="nav-link">Paths</a>
+                <a href="index.html#mentors" class="nav-link">Mentors</a>
+            </div>
+            <div class="nav-actions">
+                <a href="login.html" class="btn btn-ghost">Log In</a>
+                <a href="signup.html" class="btn btn-primary">Sign Up</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <h1 class="page-title animate-in">Explore the <span class="text-gradient">Course Catalog</span></h1>
+            <p class="section-desc animate-in" style="animation-delay: 0.1s; max-width: 600px; margin: 0 auto;">Discover top-rated courses taught by industry leading mentors and propel your career forward.</p>
+        </div>
+    </header>
+
+    <section class="container" style="padding: 3rem 1.5rem 6rem;">
+        <div class="filters-panel">
+            <select class="filter-select">
+                <option value="all">All Categories</option>
+                <option value="web">Web Development</option>
+                <option value="data">Data Science</option>
+                <option value="design">UI/UX Design</option>
+            </select>
+            <select class="filter-select">
+                <option value="popular">Most Popular</option>
+                <option value="newest">Newest Additions</option>
+                <option value="rated">Highest Rated</option>
+            </select>
+            <select class="filter-select">
+                <option value="all">Any Level</option>
+                <option value="beginner">Beginner</option>
+                <option value="intermediate">Intermediate</option>
+                <option value="advanced">Advanced</option>
+            </select>
+        </div>
+        
+        <div class="courses-grid" id="allCoursesGrid">
+            <!-- Courses rendered via JS -->
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+             <div class="logo">
+                    <div class="logo-icon"></div>
+                    <span>NextLearn</span>
+                </div>
+                <p>Empowering the world to learn without limits. Your journey starts here.</p>
+            </div>
+            <div class="footer-bottom" style="grid-column: 1 / -1;">
+                <p>&copy; 2026 NextLearn LMS. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./js/app.js"></script>
+</body>
+</html>

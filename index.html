@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NextLearn - Premium LMS Platform</title>
+    <meta name="description" content="Master new skills and transform your career with NextLearn's AI-powered learning assistance.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/index.css">
+    <link rel="stylesheet" href="./css/components.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon"></div>
+                <span>NextLearn</span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="courses.html" class="nav-link">Courses</a>
+                <a href="#paths" class="nav-link">Paths</a>
+                <a href="#mentors" class="nav-link">Mentors</a>
+            </div>
+            <div class="nav-actions">
+                <a href="login.html" class="btn btn-ghost">Log In</a>
+                <a href="signup.html" class="btn btn-primary">Sign Up</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-glow"></div>
+        <div class="hero-content">
+            <div class="hero-badge">✨ V2.0 is now live</div>
+            <h1 class="hero-title">Master New Skills, <br/><span class="text-gradient">Transform Your Career</span></h1>
+            <p class="hero-subtitle">Access world-class online courses with AI-powered learning assistance. Join thousands of learners mastering web development, data science, and more.</p>
+            <div class="hero-search glass-panel">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="search-icon"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                <input type="text" placeholder="What do you want to learn today?" id="searchInput">
+                <button class="btn btn-primary search-btn">Explore</button>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">200+</span>
+                    <span class="stat-label">Courses</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number">50k+</span>
+                    <span class="stat-label">Students</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number">4.8/5</span>
+                    <span class="stat-label">Average Rating</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Categories Section -->
+    <section class="categories container">
+        <div class="section-header">
+            <h2>Popular Categories</h2>
+            <a href="courses.html" class="link-action">View All Categories &rarr;</a>
+        </div>
+        <div class="categories-grid" id="categoriesGrid">
+            <!-- Categories rendered via JS -->
+        </div>
+    </section>
+
+    <!-- Featured Courses Section -->
+    <section class="featured-courses container">
+        <div class="section-header">
+            <h2>Featured Courses</h2>
+            <p class="section-desc">Hand-picked courses from industry experts</p>
+        </div>
+        <div class="courses-grid" id="featuredGrid">
+            <!-- Courses rendered via JS -->
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section container">
+        <div class="cta-card glass-panel interactive">
+            <div class="cta-content">
+                <h2>Ready to start your learning journey?</h2>
+                <p>Join NextLearn today and get access to over 200+ high-quality courses.</p>
+                <button class="btn btn-primary btn-large">Get Started for Free</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+             <div class="logo">
+                    <div class="logo-icon"></div>
+                    <span>NextLearn</span>
+                </div>
+                <p>Empowering the world to learn without limits. Your journey starts here.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Platform</h3>
+                <a href="#">Browse Courses</a>
+                <a href="#">Learning Paths</a>
+                <a href="#">Mentorship</a>
+                <a href="#">Pricing</a>
+            </div>
+            <div class="footer-links">
+                <h3>Company</h3>
+                <a href="#">About Us</a>
+                <a href="#">Careers</a>
+                <a href="#">Blog</a>
+                <a href="#">Contact</a>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 NextLearn LMS. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="./js/app.js"></script>
+</body>
+</html>
