@@ -159,4 +159,61 @@ document.addEventListener("DOMContentLoaded", () => {
     renderCourses("featuredGrid", 6);
     renderCourses("allCoursesGrid"); // For the courses.html page
     
+    // 4. Ask Gemini Widget Logic
+    const geminiFab = document.getElementById("geminiFab");
+    const geminiChatWindow = document.getElementById("geminiChatWindow");
+    const geminiCloseBtn = document.getElementById("geminiCloseBtn");
+    const geminiSendBtn = document.getElementById("geminiSendBtn");
+    const geminiInput = document.getElementById("geminiInput");
+    const geminiChatBody = document.getElementById("geminiChatBody");
+
+    if (geminiFab && geminiChatWindow) {
+        // Toggle chat window
+        geminiFab.addEventListener("click", () => {
+            geminiChatWindow.style.display = 'flex';
+            setTimeout(() => geminiChatWindow.classList.add("open"), 10);
+        });
+
+        geminiCloseBtn.addEventListener("click", () => {
+            geminiChatWindow.classList.remove("open");
+            setTimeout(() => geminiChatWindow.style.display = 'none', 300);
+        });
+
+        // Function to add a message
+        const addMessage = (message, sender) => {
+            const msgDiv = document.createElement("div");
+            msgDiv.className = `gemini-message ${sender}-message`;
+            msgDiv.textContent = message;
+            geminiChatBody.appendChild(msgDiv);
+            geminiChatBody.scrollTop = geminiChatBody.scrollHeight;
+        };
+
+        // Handle sending messages
+        const handleSendMessage = () => {
+            const text = geminiInput.value.trim();
+            if (text) {
+                // Add user message
+                addMessage(text, "user");
+                geminiInput.value = "";
+
+                // Mock AI response
+                setTimeout(() => {
+                    const responses = [
+                        "That's a great question! Based on your courses, I'd recommend starting with Web Architecture.",
+                        "I can certainly help you with that. Are you looking for a specific topic or a general overview?",
+                        "Interesting! Many learners have asked similar questions. Let me pull up some resources for you.",
+                        "I am Gemini, your learning assistant. I can help you find courses, summarize topics, and answer technical questions."
+                    ];
+                    const randomResponse = responses[Math.floor(Math.random() * responses.length)];
+                    addMessage(randomResponse, "ai");
+                }, 1000);
+            }
+        };
+
+        geminiSendBtn.addEventListener("click", handleSendMessage);
+        geminiInput.addEventListener("keypress", (e) => {
+            if (e.key === "Enter") handleSendMessage();
+        });
+    }
+
 });

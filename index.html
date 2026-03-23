@@ -1,16 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>NextLearn - Premium LMS Platform</title>
-    <meta name="description" content="Master new skills and transform your career with NextLearn's AI-powered learning assistance.">
+    <meta name="description"
+        content="Master new skills and transform your career with NextLearn's AI-powered learning assistance.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="./css/index.css">
     <link rel="stylesheet" href="./css/components.css">
 </head>
+
 <body>
     <!-- Navbar -->
     <nav class="navbar" id="navbar">
@@ -30,7 +34,12 @@
                 <a href="signup.html" class="btn btn-primary">Sign Up</a>
             </div>
             <button class="mobile-menu-btn" id="mobileMenuBtn">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
             </button>
         </div>
     </nav>
@@ -40,10 +49,16 @@
         <div class="hero-glow"></div>
         <div class="hero-content">
             <div class="hero-badge">✨ V2.0 is now live</div>
-            <h1 class="hero-title">Master New Skills, <br/><span class="text-gradient">Transform Your Career</span></h1>
-            <p class="hero-subtitle">Access world-class online courses with AI-powered learning assistance. Join thousands of learners mastering web development, data science, and more.</p>
+            <h1 class="hero-title">Master New Skills, <br /><span class="text-gradient">Transform Your Career</span>
+            </h1>
+            <p class="hero-subtitle">Access world-class online courses with AI-powered learning assistance. Join
+                thousands of learners mastering web development, data science, and more.</p>
             <div class="hero-search glass-panel">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="search-icon"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" class="search-icon">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
                 <input type="text" placeholder="What do you want to learn today?" id="searchInput">
                 <button class="btn btn-primary search-btn">Explore</button>
             </div>
@@ -103,7 +118,7 @@
     <footer class="footer">
         <div class="container footer-grid">
             <div class="footer-brand">
-             <div class="logo">
+                <div class="logo">
                     <div class="logo-icon"></div>
                     <span>NextLearn</span>
                 </div>
@@ -130,5 +145,49 @@
     </footer>
 
     <script src="./js/app.js"></script>
+
+    <!-- Ask Gemini Widget -->
+    <div class="gemini-widget" id="geminiWidget">
+        <button class="gemini-fab interactive" id="geminiFab" title="Ask Gemini">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+            </svg>
+        </button>
+        <div class="gemini-chat-window glass-panel" id="geminiChatWindow" style="display: none;">
+            <div class="gemini-chat-header">
+                <div class="gemini-header-title">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="url(#geminiGradient)"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <defs>
+                            <linearGradient id="geminiGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#818CF8" />
+                                <stop offset="100%" stop-color="#EC4899" />
+                            </linearGradient>
+                        </defs>
+                        <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+                    </svg>
+                    <span>Ask Gemini</span>
+                </div>
+                <button class="gemini-close-btn" id="geminiCloseBtn">&times;</button>
+            </div>
+            <div class="gemini-chat-body" id="geminiChatBody">
+                <div class="gemini-message ai-message">
+                    Hi! I'm Gemini, your AI learning assistant. How can I help you today?
+                </div>
+            </div>
+            <div class="gemini-chat-footer">
+                <input type="text" id="geminiInput" placeholder="Ask a question..." autocomplete="off" />
+                <button id="geminiSendBtn">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="22" y1="2" x2="11" y2="13"></line>
+                        <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </div>
 </body>
+
 </html>
